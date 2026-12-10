@@ -1,5 +1,5 @@
 ---
-title: Leaning how to use AI as a tester
+title: Learning how to use AI as a tester
 layout: post
 permalink: /learning-how-to-use-ai-as-a-tester/
 categories:
