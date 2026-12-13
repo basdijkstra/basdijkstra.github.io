@@ -67,7 +67,7 @@ Whether you need a focused workshop on a specific technology or a multi-day prog
 
 ## Hands-on training, wherever your team is
 
-I deliver on-site training and engineering workshops for software teams worldwide. I strongly prefer working with teams in person, where participants can collaborate, experiment and learn together. Online delivery is also available when that works better.
+I deliver on-site training and engineering workshops for software teams worldwide. I strongly prefer working with teams in person, enabling participants to collaborate, experiment and learn together. However, online delivery is also available when logistics make on-site training impossible.
 
 My workshops focus on doing, not just listening. Participants work through realistic exercises, discuss their own engineering challenges and practise techniques they can take back to their teams.
 
